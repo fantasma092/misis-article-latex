@@ -1,0 +1,846 @@
+{
+  "seed": 20261220,
+  "grid": [
+    [
+      0,
+      0,
+      640,
+      640
+    ],
+    [
+      427,
+      0,
+      1067,
+      640
+    ],
+    [
+      853,
+      0,
+      1493,
+      640
+    ],
+    [
+      1280,
+      0,
+      1920,
+      640
+    ],
+    [
+      0,
+      440,
+      640,
+      1080
+    ],
+    [
+      427,
+      440,
+      1067,
+      1080
+    ],
+    [
+      853,
+      440,
+      1493,
+      1080
+    ],
+    [
+      1280,
+      440,
+      1920,
+      1080
+    ]
+  ],
+  "frames": {
+    "20220606081027_000131_Trim_2_frame2375.jpg": {
+      "indices": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606081327_000132_Trim_1_frame2552.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "poor_visibility": false
+    },
+    "20220606081327_000132_Trim_2_frame1833.jpg": {
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605232613_000101_Trim_1_frame364.jpg": {
+      "indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "poor_visibility": false
+    },
+    "20220606232754_000161_Trim_2_frame1816.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606232154_000159_Trim_2_frame1529.jpg": {
+      "indices": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606080427_000129_Trim_2_frame1807.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "poor_visibility": false
+    },
+    "20220606085527_000146_Trim_1_frame2089.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605233213_000103_Trim_2_frame2149.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605233813_000105_Trim_2_frame1827.jpg": {
+      "indices": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606231855_000158_Trim_1_frame1147.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606232454_000160_Trim_2_frame1859.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606082827_000137_Trim_2_frame1500.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606080727_000130_Trim_2_frame1412.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606081627_000133_Trim_2_frame1243.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606082227_000135_Trim_2_frame2229.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606074627_000123_Trim_2_frame1047.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "poor_visibility": false
+    },
+    "20220606084027_000141_Trim_2_frame176.jpg": {
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606080727_000130_Trim_1_frame32.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606080427_000129_Trim_1_frame1186.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606074627_000123_Trim_1_frame2694.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605231413_000097_Trim_frame331.jpg": {
+      "indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606083727_000140_Trim_1_frame958.jpg": {
+      "indices": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606084027_000141_Trim_1_frame2078.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606084627_000143_Trim_2_frame129.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605232913_000102_Trim_1_frame2086.jpg": {
+      "indices": [
+        1,
+        4,
+        5
+      ],
+      "poor_visibility": false
+    },
+    "20220606082227_000135_Trim_1_frame2596.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606085827_000147_Trim_1_frame1893.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606233054_000162_Trim_1_frame2128.jpg": {
+      "indices": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606083427_000139_Trim_1_frame1985.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606081027_000131_Trim_1_frame2093.jpg": {
+      "indices": [
+        1,
+        4,
+        5
+      ],
+      "poor_visibility": false
+    },
+    "20220606233054_000162_Trim_2_frame405.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606083427_000139_Trim_2_frame853.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605232313_000100_Trim_1_frame719.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606233654_000164_Trim_1_frame1308.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606231855_000158_Trim_2_frame25.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606085527_000146_Trim_2_frame789.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606085227_000145_Trim_1_frame2709.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605232013_000099_Trim_1_frame1108.jpg": {
+      "indices": [
+        2,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606232154_000159_Trim_1_frame1399.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605233213_000103_Trim_1_frame1127.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606083727_000140_Trim_2_frame168.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "poor_visibility": false
+    },
+    "20220606233354_000163_Trim_1_frame317.jpg": {
+      "indices": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606085227_000145_Trim_2_frame2404.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605232913_000102_Trim_2_frame539.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "poor_visibility": false
+    },
+    "20220606085827_000147_Trim_2_frame1189.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605232313_000100_Trim_2_frame1321.jpg": {
+      "indices": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606081927_000134_Trim_2_frame2677.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606232454_000160_Trim_1_frame707.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605234113_000106_Trim_2_frame1523.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606032044_000112_Trim_frame2362.jpg": {
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606084927_000144_Trim_2_frame2532.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606082827_000137_Trim_1_frame2651.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606081927_000134_Trim_1_frame1250.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "poor_visibility": false
+    },
+    "20220606084627_000143_Trim_1_frame2658.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606233954_000165_Trim_1_frame268.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605234413_000107_Trim_frame173.jpg": {
+      "indices": [
+        1,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606075227_000125_Trim_frame36.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "poor_visibility": false
+    },
+    "20220606084327_000142_Trim_2_frame240.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606232754_000161_Trim_1_frame13.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605231713_000098_Trim_frame492.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606083127_000138_Trim_1_frame1003.jpg": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606082527_000136_Trim_1_frame2440.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605233513_000104_Trim_2_frame2540.jpg": {
+      "indices": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606233654_000164_Trim_2_frame2010.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606083127_000138_Trim_2_frame1174.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605233813_000105_Trim_1_frame2270.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606081627_000133_Trim_1_frame1362.jpg": {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606233354_000163_Trim_2_frame2331.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606084327_000142_Trim_1_frame652.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220605233513_000104_Trim_1_frame1829.jpg": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    },
+    "20220606084927_000144_Trim_1_frame2367.jpg": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "poor_visibility": false
+    }
+  }
+}
